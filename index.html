@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English জানালা</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- daisyui and tailwind css -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awsome -->
+    <script src="https://kit.fontawesome.com/585f6c273e.js" crossorigin="anonymous"></script>
+
+    <style>
+        .hind-siliguri-light {
+            font-family: "Hind Siliguri", sans-serif;
+        }
+    </style>
+
+
+</head>
+
+<body class="hind-siliguri-light pt-6">
+
+    <!-- start navbar section -->
+    <header class=" fixed top-0 left-0 w-full">
+        <div class="navbar bg-base-100 shadow-sm container mx-auto py-5 ">
+            <div class="flex-1">
+                <a class="btn btn-ghost text-xl">English <img src="./assets/logo.png" alt="">জানালা</a>
+            </div>
+            <div class="flex gap-2">
+                <button id="faq-btn"
+                    class="btn text-[#422AD5] text-xl font-semibold hover:bg-blue-300 hover:text-white"> <i
+                        class="fa-solid fa-circle-question"></i>FAQ</button>
+                <button id="learn-btn"
+                    class="btn text-[#422AD5] text-xl font-semibold hover:bg-blue-300 hover:text-white">Learn
+                    <i class="fa-solid fa-book-open"></i></button>
+
+                <button id="logout"
+                    class="btn text-[#422AD5] text-xl font-semibold hover:bg-blue-300 hover:text-white">Logout <i
+                        class="fa-solid fa-arrow-right-from-bracket"></i></button>
+
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <!-- start banner section -->
+        <section id="banner-section" class="container mx-auto pt-5">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1><span class="text-blue-300 text-4xl font-bold">English</span> <span
+                            class="text-black font-bold text-4xl">is
+                            Easy!!</span></h1>
+                    <p class="pt-6 text-[#18181B] text-base font-bold">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি
+                        যদি নতুন
+                        হন
+                        অথবা <br>
+                        আপনার দক্ষতা
+                        বাড়াতে চান,
+                        আমাদের
+                        Interactive Lessons আপনাকে নিয়ে <br>যাবে অন্য একটি Level এ</p>
+                    <legend>
+                        <form class="pt-6 " action="">
+                            <input id="input" class="px-44  pt-4 pb-4 rounded-md" type="text"
+                                placeholder="Enter Your Name">
+
+                        </form>
+                        <form class="pt-6 pb-6" action=""> <input id="input-text" class="px-44 pb-4 pt-4 rounded-md"
+                                type="password" placeholder="Enter a loging code">
+                            <div class="pt-6">
+                                <button id="get-started" type="button"
+                                    class="btn bg-[#422AD5] rounded-md text-white hover:bg-blue-950">Get
+                                    Started</button>
+                            </div>
+                        </form>
+                    </legend>
+
+                </div>
+                <img class="w-[734px]" src="./assets/hero-student.png" alt="">
+
+            </div>
+        </section>
+
+        <!-- learn vocabulary part -->
+        <section class="container mx-auto mt-24" id="lession-data">
+            <div id="lession" class="scroll-mt-26">
+                <h2 class="text-center"><span class="text-4xl text-[#00BCFF] font-bold">Let's</span> <span
+                        class="text-4xl text-black font-bold">Learn
+                        Vocabularies</span></h2>
+            </div>
+            <div id="lession-container" class=" flex justify-center py-9 gap-5">
+
+            </div>
+
+            <div class="text-center bg-[#F8F8F8] rounded-md p-16 mt-10" id="data">
+                <h2 class=" pb-3 text-sm text-[#79716B] font-semibold ">আপনি এখনো কোন Lesson Select করেননি</h2>
+                <p class=" text-black font-bold text-3xl">একটি Lesson Select করুন।</p>
+            </div>
+
+            <div id="spiner" style="display: none;" class="text-center"><span
+                    class=" loading loading-dots loading-xl"></span></div>
+        </section>
+
+        <section class="container mx-auto">
+            <div id="page-container" class="page-container  text-center grid grid-cols-3 gap-4">
+                <div class="col-span-full flex flex-col justify-center items-center py-20">
+
+
+
+
+
+                </div>
+
+        </section>
+        <section class="container mx-auto py-50 py-50" id="section">
+            <!-- start FQ section -->
+            <div id="faq-section" class="scroll-mt-24">
+                <h1 class=" text-center pb-8"> <span class="text-[#00BCFF] text-4xl font-bold">Frequently</span>
+                    <span class="text-[#18181B] font-bold text-4xl ">Asked
+                        Questions</span>
+                </h1>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" checked="checked" />
+                    <div class="collapse-title font-bold text-xl "> 1.what the difference between var, let, and const
+                    </div>
+                    <div class="collapse-content text-sm">
+                        <p class="text-xl">
+                            Ans:
+                            In JavaScript, var, let, and const are used to declare variables, but they have some key
+                            differences in terms of scope, hoisting, redeclaration, and reassignment.
+                        </p>
+                        <br>
+                        <ol>
+                            <li> <span class="text-sm font-bold">1. var –</span> Look for
+                                1.Scope: Function-scoped (accessible only inside the function where it's declared). <br>
+                                2. Hoisting: Hoisted to the top of its scope but initialized as undefined. <br>
+                                Red</li>
+                            <br>
+                            <li><span class="text-sm font-bold"> 2. let–</span> If the site
+                                1.Scope: Block-scoped (accessible only within {} where it's declared).
+                                2.Hoisting: Hoisted but placed in a Temporal Dead Zone (TDZ) until initialized.
+                                3. Redeclaration: Cannot be redeclared in the same scope.</li>
+                            <br>
+                            <li><span class="text-sm font-bold">3. const –</span> Use exercises,
+                                1. Scope: Block-scoped (same as let). <br>
+                                2. Hoisting: Hoisted but remains in TDZ until assigned a value. <br>
+                                3. Redeclaration: Not allowed. <br>
+                                4. Reassignment: Cannot be reassigned after initialization. However, if it's an object
+                                <br>
+                                or array, its properties or elements can be modified..
+                            </li>
+
+                        </ol>
+
+                    </div>
+                </div>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title  font-bold text-xl"> 2.what the difference between map(), forEach(), and
+                        filter()</div>
+                    <div class="collapse-content text-sm">
+
+                        <h3 class="text-xl">Ans: <br>
+                            Difference Between map(), forEach(), and filter() in JavaScript
+                            These three methods—map(), forEach(), and filter()—are used to iterate over arrays in
+                            JavaScript. However, they serve different purposes.</h3> <br>
+                        <ol>
+                            <li> <span class="text-sm font-bold"> 1. map()–</span>
+                                1.Purpose: Creates a new array by applying a function to each element. <br>
+                                2. Returns: A new array with modified elements. <br>
+                                3. Modifies Original Array? No.
+                                Red</li>
+                            <br>
+                            <li><span class="text-sm font-bold"> 2. forEach()–</span> If the site
+                                1.Purpose: Loops through each element and performs an operation (but does not return
+                                anything). <br>
+                                2.Returns: undefined (does not create a new array). <br>
+                                3.Modifies Original Array? Yes, if you modify elements inside the function..</li>
+                            <br>
+                            <li><span class="text-sm font-bold">3. filter()–</span> Use exercises,
+                                1. Purpose: Creates a new array with elements that satisfy a condition. <br>
+                                3.Returns: A new array with only the elements that pass the test. <br>
+                                4. Modifies Original Array? No.
+                                <br>
+                                or array, its properties or elements can be modified..
+                            </li>
+
+                        </ol>
+                    </div>
+                </div>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title  font-bold text-xl">3. What are arrow functions and how they are
+                        different
+                        from regular functions</div>
+                    <div class="collapse-content text-sm">
+                        <h3 class="text-xl">Ans:</h3> <br>
+                        <p class="text-sm font-semibold"></p>
+                        Arrow functions (=>) are a modern and more concise way to write functions in JavaScript.
+                        However, they behave differently from regular functions in certain ways.
+                        </p>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title  font-bold text-xl">4. How do JavaScript Promises work?
+                        </div>
+                        <div class="collapse-content text-sm">
+                            <h3 class="text-xl">Ans: <br>
+                                A Promise in JavaScript is used to handle asynchronous operations. It represents a
+                                future value that may either be resolved (success) or rejected (failure).
+                            </h3> <br>
+                            <p class="text-sm font-semibold">
+                                <br>
+
+                                1. <span class="text-sm font-bold"> Pending → </span> The operation is still in
+                                progress.
+                                <br>
+                                <br>The operation was successful.
+                                <br>
+                                <br>
+                                3.<span class="text-sm font-bold"> Rejected →</span>The operation failed.
+                                <br>
+                                <br>
+                                4. <span class="text-sm font-bold">Use in Sentences:</span> Notun word diye
+                                sentence
+                                likhun.
+                                <br>
+                                <br>
+                                5. <span class="text-sm font-bold"> resolve() →</span> Marks the promise as successful.
+                                <br>
+                                <br>
+
+                                6.<span class="text-sm font-bold"> reject() → </span> Marks the promise as failed.
+                                <br>
+                                <br>
+                                7.<span class="text-sm font-bold"> .then() → </span> Executes when the promise is
+                                resolved.
+                                <br>
+                                <br>
+                                8.<span class="text-sm font-bold"> .catch() </span> Executes when the promise is
+                                rejected.
+                                <br>
+                                <br>
+                                9.<span class="text-sm font-bold"> .finally() </span> Executes regardless of success or
+                                failure.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title  font-bold text-xl">5. How does closures work in JavaScript
+                        </div>
+                        <div class="collapse-content text-sm">
+                            <h3 class="text-xl font-bold">Ans:</h3> <br>
+                            <p class="text-xl">
+                                <span class="text-xl font-bold"> Definition:</span>
+
+                                A closure is created when a function inside another function continues to access
+                                variables
+                                from the outer function even after the outer function has returned.
+                            </p> <br> <br>
+
+                            <span class="text-xl font-bold">How it Works?- <br></span>
+                            <p class="text-xl">
+                                1.outerFunction() is called and returns innerFunction().
+                                2.innerFunction() still remembers outerVar even after outerFunction() has executed.
+                                3.This happens because JavaScript preserves the scope of the outer function when
+                                returning
+                                an
+                                4.inner function.
+
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <section class="container mx-auto py-6">
+            <div class="flex justify-between">
+                <div>
+                    <div class="flex">
+                        <h3 class="text-center text-xl text-black font-bold">English</h3>
+                        <a href=""><img src="./assets/logo.png" alt=""></a>
+                        <h3 class="text-center text-xl text-black">জানালা</h3>
+                    </div>
+                    <div>
+                        <h2 class="pt-4">ইংরেজি শিখুন সহজে</h2>
+                        <p class="pt-2 text-sm">Providing ED-Tech Applications since 2025</p>
+                    </div>
+                </div>
+                <div class="">
+                    <h4 class="text-center pb-2 text-[#18181B]">Follow us</h4>
+                    <div class="flex items-center gap-4">
+                        <a href="https://www.facebook.com"><img src="./assets/fb-thumb.png" alt=""></a>
+                        <a href="https://www.youtube.com" target="_blank"><img src="./assets/youtube-thumb.png"
+                                alt=""></a>
+                        <a href="https://www.instagram.com" target="_blank""><img src=" ./assets/instagram-thumb.png"
+                            alt=""></a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </footer>
+    <!-- Open the modal using ID.showModal() method -->
+    <!-- <button class="btn" onclick="my_modal_1.showModal()">open modal</button> -->
+    <dialog id="word_details" class="modal">
+        <div class="modal-box">
+            <div id="word-containers">
+
+            </div>
+            <h3 class="text-lg font-bold"></h3>
+            <p class="py-4"></p>
+            <div class="modal-action">
+                <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn bg-[#422AD5] text-white rounded-xl">Complete Learning</button>
+                </form>
+            </div>
+        </div>
+
+    </dialog>
+
+    <script src="./script.js/new.js"></script>
+
+    <script src="./script.js/login.js"></script>
+
+    <script src=" ./script.js/english.js"></script>
+    <script src="./script.js/button.js"></script>
+
+</body>
+
+</html>
